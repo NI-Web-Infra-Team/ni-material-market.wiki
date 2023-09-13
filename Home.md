@@ -1,1 +1,1 @@
-Welcome to the nuxt-element-plus-admin wiki!
+欢迎来到 Nuxt Element Plus Admin wiki！
